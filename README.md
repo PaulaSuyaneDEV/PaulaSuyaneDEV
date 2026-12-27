@@ -54,11 +54,6 @@ Currently interested in:
 
 -----------------------------------------------------------------
 
-#  Featured Projects
-
-🔹 IQALAB
------------------------------------------------------------------
-
 #  Contact
 
 - LinkedIn: [Paula Suyane](https://www.linkedin.com/in/paula-s-68a465179/)
